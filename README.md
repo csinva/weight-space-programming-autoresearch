@@ -10,7 +10,7 @@
   <a href="#citation"><img src="https://img.shields.io/badge/cite-BibTeX-D6487E?style=flat-square" alt="BibTeX"></a>
 </p>
 
-<p align="center"><img src=".github/readme/fig1_loop.png" width="100%" alt="The iWSP loop: an LLM agent writes every weight of a model in code, with no training allowed; a fixed evaluator scores it, and the score guides the next revision. After the search, an LLM judge audits the models and a fresh agent rebuilds each model from a 200-word description."></p>
+<p align="center"><img src=".github/readme/teaser.gif" width="100%" alt="Animated overview of interpretable weight-space programming (iWSP): an LLM agent writes an interpretable brain encoding model directly in code with no training, evaluates it against recorded brain activity, and iteratively keeps the best revisions."></p>
 
 ## Overview
 
