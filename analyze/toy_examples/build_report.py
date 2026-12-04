@@ -472,6 +472,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   code { background:#f1f5f9; padding:1px 5px; border-radius:4px; font-size:12.5px; }
   .defs p { font-size:14.5px; margin:0 0 12px; max-width:900px; }
   .defs details summary { cursor:pointer; margin:6px 0; }
+  pre.bib { background:#f8fafc; border:1px solid var(--line); border-radius:8px; padding:14px 16px; font-size:12.5px; overflow-x:auto; white-space:pre; }
   .todo { background:#fef3c7; color:#92400e; padding:1px 6px; border-radius:4px; font-weight:600; }
 </style>
 </head>
@@ -481,6 +482,8 @@ TEMPLATE = r"""<!DOCTYPE html>
     <h1>Weight-Space Programming Autoresearch</h1>
     <p class="sub">An autonomous agent writes transformer weights directly, with no training, to solve tasks with known solutions.
       Every point below is one weight-space program, numbered in the order it was tried.</p>
+    <p class="note">From the paper <a href="https://arxiv.org/abs/2611.18114">Interpretable weight-space programming builds transparent transformers and brain encoding models</a>
+      (<a href="https://github.com/csinva/weight-space-programming-autoresearch">code</a>). If you use this in academic work, please <a href="#citation">cite the paper</a>.</p>
   </header>
 __DEFS__
   <h2 id="results">Results</h2>
@@ -518,6 +521,18 @@ __OLDDEFS__
   </div>
   <h3 style="margin-top:28px">All tasks together (earlier runs)</h3>
   <div class="card"><div id="summaryPlotOld" style="width:100%;height:520px;"></div></div>
+
+  <h2 id="citation">Citation</h2>
+  <p class="note">If you use this in academic work, please cite the <a href="https://arxiv.org/abs/2611.18114">paper</a>:</p>
+<pre class="bib">@misc{mehta2026interpretableweightspaceprogrammingbuilds,
+      title={Interpretable weight-space programming builds transparent transformers and brain encoding models},
+      author={Yash Mehta and Chandan Singh and Weijia Xu and Richard J. Antonello and Adeen Flinker and Nima Mesgarani and Michael F. Bonner and Nebojsa Jojic and Jianfeng Gao},
+      year={2026},
+      eprint={2611.18114},
+      archivePrefix={arXiv},
+      primaryClass={cs.CE},
+      url={https://arxiv.org/abs/2611.18114},
+}</pre>
 
   <footer>
     Generated from <code>experiments/runs/opus55/*/results/overall_results.csv</code> and <code>experiments/runs/may15/*/results/overall_results.csv</code> by <code>analyze/toy_examples/build_report.py</code>.
