@@ -1,4 +1,10 @@
-<h1 align="center">Interpretable weight-space programming builds transparent transformers and brain encoding models</h1>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/logo_dark.svg">
+  <img src=".github/readme/logo.svg" width="232" alt="iWSP">
+</picture>
+</p>
+<h3 align="center">Interpretable weight-space programming builds transparent transformers and brain encoding models</h3>
 
 <p align="center">Yash&nbsp;Mehta<sup>1,2</sup> &nbsp;·&nbsp; Chandan&nbsp;Singh<sup>1</sup> &nbsp;·&nbsp; Weijia&nbsp;Xu<sup>1</sup> &nbsp;·&nbsp; Richard&nbsp;J.&nbsp;Antonello<sup>3</sup> &nbsp;·&nbsp; Adeen&nbsp;Flinker<sup>4</sup> &nbsp;·&nbsp; Nima&nbsp;Mesgarani<sup>3</sup> &nbsp;·&nbsp; Michael&nbsp;F.&nbsp;Bonner<sup>2</sup> &nbsp;·&nbsp; Nebojsa&nbsp;Jojic<sup>1</sup> &nbsp;·&nbsp; Jianfeng&nbsp;Gao<sup>1</sup></p>
 
